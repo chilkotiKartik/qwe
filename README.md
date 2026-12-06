@@ -1,62 +1,62 @@
-# Field Ledger (Plan2Reality) - SIH 2026
+<div align="center">
 
-An intelligent construction field operations and project ledger management platform.
+# 🏗️ Field Ledger (`Plan2Reality`) — SIH 2026
 
-## Overview
+**Intelligent construction field operations, 3D site scene visualization, Critical Path Method (CPM) analysis, and evidence-backed project ledger.**
 
-Field Ledger provides real-time field progress synchronization, 3D site scene visualization, critical path method (CPM) analysis, conflict detection, automated evidence matching, and role-based operational audit trails.
+[![TanStack Start](https://img.shields.io/badge/TanStack-Start_%26_Router-FF4154?style=flat-square)](https://tanstack.com/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![Three.js](https://img.shields.io/badge/3D-React_Three_Fiber-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://docs.pmnd.rs/react-three-fiber/)
+[![Supabase](https://img.shields.io/badge/Supabase-Auth_%26_Storage-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
+[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
 
-## Tech Stack
+</div>
 
-- **Frontend**: React 19, TypeScript, Tailwind CSS, Radix UI, Lucide Icons, Three.js / React Three Fiber
-- **Routing & State**: TanStack Router, TanStack React Query
-- **Backend & Storage**: Supabase (Database, Auth, Storage)
-- **Build Tool**: Vite
+---
 
-## Getting Started
+## 📌 Overview
 
-### Prerequisites
+**Field Ledger (Plan2Reality)** bridges construction planning and on-site execution by synchronizing live field progress with 3D site visualization, CPM schedule analysis, conflict detection, automated evidence matching, and role-based operational audit trails.
 
-- Node.js 20+
-- npm, pnpm, or bun
+## ✨ Capabilities
 
-### Installation
+- **3D Site Visualization:** Interactive 3D rendering powered by `@react-three/fiber` and `@react-three/drei`.
+- **Critical Path & Conflict Detection:** Real-time schedule tracking and milestone conflict checks.
+- **Evidence & Audit Trails:** Automated field evidence matching and role-based operational logging.
+- **Type-Safe Routing & State:** Built on TanStack Start, TanStack Router (`src/routeTree.gen.ts`), and TanStack React Query.
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React 19, TypeScript, Tailwind CSS v4, Radix UI, Lucide Icons, `cmdk`
+- **3D Engine:** `@react-three/fiber`, `@react-three/drei`
+- **Data & Backend:** Supabase (`supabase/migrations`, `supabase/config.toml`), TanStack React Query
+- **Tooling:** Vite, ESLint, Prettier, Bun / npm compatible
+
+## 🚀 Getting Started
 
 ```bash
-npm install
-```
-
-### Environment Setup
-
-Create a `.env` file from `.env.example`:
-
-```bash
+npm install         # or bun install
 cp .env.example .env
-```
-
-Configure your Supabase credentials:
-```env
-VITE_SUPABASE_URL=https://<your-project>.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=<your-publishable-key>
-VITE_SUPABASE_PROJECT_ID=<your-project-id>
-```
-
-### Development
-
-```bash
 npm run dev
 ```
 
-### Production Build
+Build & preview:
 
 ```bash
 npm run build
+npm run preview
 ```
 
-## Deployment on Vercel
+## 📂 Project Structure
 
-1. Push your code to GitHub.
-2. Import the repository in [Vercel](https://vercel.com).
-3. Set the Environment Variables (`VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`, `VITE_SUPABASE_PROJECT_ID`).
-4. Set the build command to `npm run build`.
-5. Deploy!
+```text
+.
+├── src/
+│   ├── routes/         # File-based TanStack Router routes
+│   ├── components/     # UI & 3D site components
+│   ├── hooks/          # Custom React hooks
+│   ├── integrations/   # Client integrations
+│   └── lib/            # Shared utilities & domain logic
+├── supabase/           # Database migrations & local config
+└── vite.config.ts
+```
