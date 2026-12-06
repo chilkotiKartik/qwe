@@ -1,38 +1,34 @@
 <div align="center">
 
-# 🏗️ Field Ledger (`Plan2Reality`) — SIH 2026
+<img src="./assets/hero.svg" width="100%" alt="Overview"/>
 
-**Intelligent construction field operations, 3D site scene visualization, Critical Path Method (CPM) analysis, and evidence-backed project ledger.**
+<a href="https://github.com/chilkotikartik/qwe"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Overview%20%E2%80%94%20React%20%C2%B7%20TypeScript%20%C2%B7%20Tailwind%20CSS%3BField%20Ledger%20%28Plan2Reality%29%20bridges%20construction%20planning%20and%20on-site%20execution%20by%20synchroni...%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Overview animated summary"/></a>
 
-[![TanStack Start](https://img.shields.io/badge/TanStack-Start_%26_Router-FF4154?style=flat-square)](https://tanstack.com/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![Three.js](https://img.shields.io/badge/3D-React_Three_Fiber-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://docs.pmnd.rs/react-three-fiber/)
-[![Supabase](https://img.shields.io/badge/Supabase-Auth_%26_Storage-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
-[![License](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)
+<img src="https://img.shields.io/badge/React-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="React"/> <img src="https://img.shields.io/badge/TypeScript-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="TypeScript"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Tailwind CSS"/>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📌 Overview
+## Overview
 
 **Field Ledger (Plan2Reality)** bridges construction planning and on-site execution by synchronizing live field progress with 3D site visualization, CPM schedule analysis, conflict detection, automated evidence matching, and role-based operational audit trails.
 
-## ✨ Capabilities
+## Capabilities
 
 - **3D Site Visualization:** Interactive 3D rendering powered by `@react-three/fiber` and `@react-three/drei`.
 - **Critical Path & Conflict Detection:** Real-time schedule tracking and milestone conflict checks.
 - **Evidence & Audit Trails:** Automated field evidence matching and role-based operational logging.
 - **Type-Safe Routing & State:** Built on TanStack Start, TanStack Router (`src/routeTree.gen.ts`), and TanStack React Query.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend:** React 19, TypeScript, Tailwind CSS v4, Radix UI, Lucide Icons, `cmdk`
 - **3D Engine:** `@react-three/fiber`, `@react-three/drei`
 - **Data & Backend:** Supabase (`supabase/migrations`, `supabase/config.toml`), TanStack React Query
 - **Tooling:** Vite, ESLint, Prettier, Bun / npm compatible
 
-## 🚀 Getting Started
+## Getting Started
 
 ```bash
 npm install         # or bun install
@@ -47,7 +43,7 @@ npm run build
 npm run preview
 ```
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 .
@@ -60,3 +56,11 @@ npm run preview
 ├── supabase/           # Database migrations & local config
 └── vite.config.ts
 ```
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=OVERVIEW%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
